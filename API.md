@@ -1,3 +1,5 @@
+# API
+
 This page describes the interface of extended LZ4 implementation for the Linux Kernel and differentiates it from the standard one.
 
 ## Standard LZ4 Compression
