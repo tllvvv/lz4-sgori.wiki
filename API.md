@@ -1,5 +1,3 @@
-# API
-
 This page describes the interface of extended LZ4 implementation for the Linux Kernel and differentiates it from the standard one.
 
 ## Standard LZ4 Compression
@@ -57,7 +55,7 @@ Signature of the most commonly used [LZ4 function for compression](https://elixi
  */
 int LZ4_decompress_safe(const char *source, char *dest, int compressedSize,
 	int maxDecompressedSize)
-
+```
 ## Extended LZ4
 
 This repo provides an implementation of LZ4 compression/decompression for the Linux Kernel, extended for managing scatter-gather buffers.
