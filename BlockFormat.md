@@ -1,5 +1,3 @@
-# Block Format
-
 Detailed LZ4 block format description can be found at: <https://github.com/lz4/lz4/blob/dev/doc/lz4_Block_format.md>.
 
 Essentially, a single LZ4 block consists of multiple sequences, which are comprised of the following parts:

@@ -1,6 +1,4 @@
-# Usage
-
-This page provides a guide for setting up and using the testing block device, as well as interacting with the library [API](API.md).
+This page provides a guide for setting up and using the testing block device, as well as interacting with the library [API](API).
 
 ## Building
 
@@ -70,7 +68,7 @@ make clean
 
 ## Using the library
 
-To use the functions described in [API](API.md) in your own code, modules `lz4e_compress` and `lz4e_decompress` must be
+To use the functions described in [API](API) in your own code, modules `lz4e_compress` and `lz4e_decompress` must be
 inserted into your kernel. After that, to be able to access exported symbols you can either:
 - compile your module against ours using a top-level Makefile/Kbuild file;
 - set `KBUILD_EXTRA_SYMBOLS` variable in your Makefile to contain an absolute path to `Module.symvers` file of the built library.

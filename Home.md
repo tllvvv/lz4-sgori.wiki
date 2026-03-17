@@ -1,5 +1,3 @@
-# Home
-
 LZ4 is a fast lossless compression algorithm, implementation of which is included in the Linux Kernel.
 For its extreme (de)compression speed it is often used with block layer I/O. Here are some of known applications of LZ4:
 - Linux Kernel ZRAM: <https://docs.kernel.org/admin-guide/blockdev/zram.html>
@@ -20,7 +18,7 @@ It also features a block device module which works as a proxy over an existing d
 and comparing it to the standard implementation in the block layer setting.
 
 ## Contents
-- [API](API.md) — standard and extended LZ4 interface description;
-- [BlockFormat](BlockFormat.md) — LZ4 block format description, independent of implementation;
-- [Compression](Compression.md) — standard LZ4 compression algorithm, implementation details for the extended version;
-- [Usage](Usage.md) — a guide on using the modified LZ4, as well as the proxy block device.
+- [API](API) — standard and extended LZ4 interface description;
+- [BlockFormat](BlockFormat) — LZ4 block format description, independent of implementation;
+- [Compression](Compression) — standard LZ4 compression algorithm, implementation details for the extended version;
+- [Usage](Usage) — a guide on using the modified LZ4, as well as the proxy block device.
