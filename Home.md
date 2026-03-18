@@ -21,4 +21,5 @@ and comparing it to the standard implementation in the block layer setting.
 - [API](API) — standard and extended LZ4 interface description;
 - [BlockFormat](BlockFormat) — LZ4 block format description, independent of implementation;
 - [Compression](Compression) — standard LZ4 compression algorithm, implementation details for the extended version;
+- [Decompression](Decompression) - standert LZ4 decompression algorithm, implementation details for the extended version;
 - [Usage](Usage) — a guide on using the modified LZ4, as well as the proxy block device.
